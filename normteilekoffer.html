@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <title>Normteilekoffer MT-01 · Mobiles Lernlabor × INKA · LED Universum</title>
+  <meta name="description" content="Der Normteilekoffer MT-01 für den Metalltechnikunterricht. Bestückung, Unterricht mit INKA und geplante Verkaufspreise für ein Einzelstück oder zehn Koffer.">
+  <style>
+    :root { color-scheme: dark; --bg:#0b1120; --text:#f1f5fb; --dim:#bbc8d8; --accent:#7ce6ec; --rule:#344354; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:1rem/1.6 "Inter",system-ui,sans-serif; }
+    .wrap { width:min(73rem,91%); margin-inline:auto; }
+    a { color:var(--accent); text-underline-offset:.23em; }
+    a:hover { color:white; }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+    header, footer { border-block:1px solid var(--rule); }
+    header .wrap, footer .wrap, nav { display:flex; flex-wrap:wrap; align-items:center; gap:1.2rem; }
+    header .wrap, footer .wrap { justify-content:space-between; padding-block:1rem; }
+    header a { text-decoration:none; padding-block:.2rem; }
+    .brand { color:var(--text); font-weight:750; }
+    nav a, footer { font-size:.92rem; }
+    h1,h2,h3,p,figure,dl,ol { margin:0; }
+    h1,h2,h3 { line-height:1.12; text-wrap:balance; }
+    h1 { margin:.6rem 0 1.15rem; font-size:clamp(2.4rem,4.7vw,4.5rem); letter-spacing:-.05em; }
+    h1 span { color:var(--accent); white-space:nowrap; }
+    h2 { font-size:clamp(1.7rem,3.4vw,2.7rem); letter-spacing:-.035em; margin-bottom:.9rem; }
+    h3 { font-size:1.12rem; margin-bottom:.35rem; }
+    p,dd,figcaption { color:var(--dim); }
+    .hero { display:grid; grid-template-columns:1fr 1.14fr; align-items:center; gap:clamp(2rem,4vw,4rem); padding-block:clamp(2.5rem,5vw,5rem); }
+    .intro { font-size:clamp(1.07rem,1.8vw,1.28rem); max-width:32em; }
+    .kicker { color:var(--accent); font-size:.79rem; text-transform:uppercase; letter-spacing:.12em; font-weight:700; }
+    figure img { width:100%; height:auto; display:block; border:1px solid var(--rule); border-radius:.8rem; }
+    figcaption { margin-top:.4rem; font-size:.82rem; }
+    section { border-top:1px solid var(--rule); padding-block:clamp(2rem,4vw,3.75rem); scroll-margin-top:1rem; }
+    .split { display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.25fr); gap:clamp(1.4rem,5vw,5rem); }
+    .split > div > p + p { margin-top:.9rem; }
+    .inventory, .costs { padding:0; }
+    .inventory div, .costs div { display:flex; align-items:baseline; gap:1rem; justify-content:space-between; border-bottom:1px solid var(--rule); padding:.55rem 0; }
+    .inventory div:first-child, .costs div:first-child { padding-top:0; }
+    .inventory dd, .costs dd { margin:0; white-space:nowrap; color:var(--text); font-weight:700; font-variant-numeric:tabular-nums; }
+    .costs .total { border:0; padding-top:.9rem; font-weight:750; }
+    .total dd { color:var(--accent); }
+    .lesson { list-style:none; padding:0; }
+    .lesson li { display:grid; grid-template-columns:4.7rem minmax(0,1fr); gap:1rem; padding:.95rem 0; border-top:1px solid var(--rule); }
+    .lesson li:first-child { border:0; padding-top:0; }
+    .duration { color:var(--accent); font-weight:700; white-space:nowrap; }
+    .note { margin-top:1.2rem; font-size:.94rem; }
+    .pricing { max-width:58rem; }
+    .pricing > p { max-width:66ch; }
+    .price-table { width:100%; margin:1.55rem 0 1rem; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+    .price-table caption { text-align:left; font-weight:700; margin-bottom:.45rem; }
+    .price-table td, .price-table th { padding:.65rem .55rem; border-bottom:1px solid var(--rule); text-align:right; }
+    .price-table th:first-child { width:50%; padding-left:0; text-align:left; }
+    .price-table tbody th { color:var(--dim); font-weight:450; }
+    .price-table td { white-space:nowrap; }
+    .price-table .subtotal th, .price-table .subtotal td { font-weight:700; color:var(--text); }
+    .price-table tfoot { background:#17323f; color:var(--accent); font-weight:750; }
+    .price-table tfoot th:first-child { padding-left:.55rem; }
+    .pricing details { margin-top:1.1rem; border-block:1px solid var(--rule); padding:.75rem 0; }
+    .pricing summary { cursor:pointer; color:var(--accent); font-weight:650; }
+    .pricing summary:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    .pricing ul { padding-inline-start:1.25rem; max-width:78ch; color:var(--dim); }
+    .pricing li + li { margin-top:.4rem; }
+    @media (max-width:520px) {
+      .price-table th:first-child { width:41%; overflow-wrap:anywhere; }
+      .price-table td, .price-table th { padding:.55rem .18rem; font-size:.90rem; }
+    }
+    .skip { position:absolute; left:-9999px; }
+    .skip:focus { left:1rem; top:.5rem; background:var(--bg); padding:.5rem; }
+    @media (max-width:760px) {
+      .hero,.split { grid-template-columns:1fr; }
+      header .wrap { gap:.45rem 1rem; }
+      nav { gap:1rem; }
+    }
+    @media (max-width:400px) {
+      header .wrap { align-items:flex-start; flex-direction:column; }
+      .lesson li { grid-template-columns:4.1rem minmax(0,1fr); gap:.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./">LED Universum · Flieden-Struth</a>
+      <nav aria-label="Auf dieser Seite"><a href="#bestueckung">Bestückung</a><a href="#unterricht">Unterricht</a><a href="#kosten">Prototypkosten</a><a href="#verkaufspreis">Verkaufspreis</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="inhalt">
+    <div class="hero">
+      <div>
+        <p class="kicker">Mobiles Lernlabor × INKA</p>
+        <h1>Normteilekoffer <span>MT-01</span></h1>
+        <p class="intro">Welche Mutter passt auf welche Schraube? Mit dem Koffer sollen Lernende in der Metalltechnik Bauteile vergleichen und ihre Auswahl an zwei Montageplatten erproben.</p>
+        <p class="note"><a href="#verkaufspreis">Geplante Preise pro Koffer ansehen</a></p>
+      </div>
+      <figure>
+        <img src="assets/images/new-ideas/systainer8-normteilekoffer.webp" width="1200" height="800" alt="Entwurf des geöffneten Koffers mit sortierten Normteilen, Bildschirm im Deckel und Drucker darunter.">
+        <figcaption>Konzeptbild des geplanten Koffers mit Druckerauszug.</figcaption>
+      </figure>
+    </div>
+    <section class="split" id="bestueckung" aria-labelledby="teile-titel">
+      <div><h2 id="teile-titel">Was kommt in den Koffer?</h2>
+        <p>Die losen Teile sind zum Montieren gedacht. Von jeder Sorte bleibt ein eigenes Referenzteil zum Vergleichen im Koffer.</p>
+        <p>Vorgesehen sind außerdem ein aufgesetztes Dokumentenfach und ein A4-Drucker im Auszug unter dem Koffer. Im digitalen Kofferbuch lässt sich die Entnahme und Rückgabe offline durchspielen.</p>
+      </div>
+      <dl class="inventory">
+        <div><dt>Lose Normteile aus zehn Sorten</dt><dd>je 4 · gesamt 40</dd></div>
+        <div><dt>Referenzteile</dt><dd>10 Stück</dd></div>
+        <div><dt>Werkstoffproben</dt><dd>10 Stück</dd></div>
+        <div><dt>Montageplatten für M4 und M6</dt><dd>2 Stück</dd></div>
+      </dl>
+    </section>
+    <section class="split" id="unterricht" aria-labelledby="unterricht-titel">
+      <div>
+        <h2 id="unterricht-titel">Eine Unterrichtsstunde mit INKA</h2>
+        <p>Im Beispiel stehen 45 Minuten Werkstattunterricht fest im Kalender. Für die Nachbereitung wählen die Lernenden ein eigenes Zeitfenster. In INKA können sie ihre tatsächliche Lernzeit mit der Planung vergleichen.</p>
+        <p><a href="https://mobiles-lernlabor-inka.bouncyvole131.chatgpt.site">Zum Projekt Mobiles Lernlabor × INKA</a></p>
+        <p><a href="https://werkstatt-schnarr.bouncyvole131.chatgpt.site/#probe" rel="noreferrer nofollow">Unterrichtsprobe in der Werkstatt Schnarr (privat)</a></p>
+      </div>
+      <ol class="lesson">
+        <li><span class="duration">10 Min.</span><div><h3>Teile erkennen</h3><p>Schraube, Mutter und Unterlegscheibe benennen. Die Größen M4 und M6 mit den Referenzteilen vergleichen.</p></div></li>
+        <li><span class="duration">25 Min.</span><div><h3>Verbindung montieren</h3><p>Passende Teile für eine Montageplatte auswählen, zusammensetzen und die Auswahl begründen.</p></div></li>
+        <li><span class="duration">10 Min.</span><div><h3>Koffer auffüllen</h3><p>Die Verbindung lösen, die Teile zählen und wieder einsortieren.</p></div></li>
+        <li><span class="duration">15 Min.</span><div><h3>Flexibel nachbereiten</h3><p>Die Verbindung skizzieren und in einem Satz erklären, welche Aufgabe die Unterlegscheibe erfüllt.</p></div></li>
+      </ol>
+    </section>
+    <section class="split" id="kosten" aria-labelledby="kosten-titel">
+      <div>
+        <h2 id="kosten-titel">Was kostet der Einkauf für den Prototyp?</h2>
+        <p>Der erste Einkauf einschließlich Anlieferung und Druckstrom kostet voraussichtlich <strong>1.040,06&nbsp;€ brutto</strong>. Computer und 3D-Drucker sind als vorhanden eingeplant. Die folgende Verkaufskalkulation berücksichtigt zusätzlich die Arbeitszeit und die Nutzung des 3D-Druckers.</p>
+        <p>Finanzierung, Aufbau und Erprobung an einer beruflichen Schule sind offen.</p>
+      </div>
+      <div>
+        <dl class="costs">
+          <div><dt>Koffer und Behälter</dt><dd>212,74&nbsp;€</dd></div>
+          <div><dt>Drucker und Datentechnik</dt><dd>474,33&nbsp;€</dd></div>
+          <div><dt>Werkzeug, Einsätze und 3D-Druck</dt><dd>170,67&nbsp;€</dd></div>
+          <div><dt>Normteile, Proben und Zubehör</dt><dd>136,50&nbsp;€</dd></div>
+          <div><dt>Versand und Strom für den Druck</dt><dd>45,82&nbsp;€</dd></div>
+          <div class="total"><dt>Geplante Ausgaben für den Prototyp</dt><dd>1.040,06&nbsp;€</dd></div>
+        </dl>
+        <p class="note">Kostenschätzung vom 11. Dezember 2026.</p>
+      </div>
+    </section>
+    <section id="verkaufspreis" class="pricing" aria-labelledby="preis-titel">
+      <h2 id="preis-titel">Welcher Verkaufspreis ist geplant?</h2>
+      <p>Ein einzeln gefertigter MT-01 ist mit <strong>2.607,59&nbsp;€</strong> kalkuliert. Werden zehn gleich ausgestattete Koffer gefertigt und verkauft, sinkt der geplante Endpreis auf <strong>1.647,73&nbsp;€ pro Koffer</strong>. Beide Preise enthalten den Versand innerhalb Deutschlands und 19&nbsp;% Umsatzsteuer. Es sind Planpreise, Stand 11. Dezember 2026.</p>
+      <table class="price-table">
+        <caption>Kalkulation je Koffer</caption>
+        <thead><tr><th scope="col">Kosten und Erlös</th><th scope="col">Einzelstück</th><th scope="col">Serie mit 10 Stück</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Teile, Anlieferung und Druckstrom</th><td>874,00&nbsp;€</td><td>768,72&nbsp;€</td></tr>
+          <tr><th scope="row">Personal · 6 Std. × 35&nbsp;€</th><td>210,00&nbsp;€</td><td>210,00&nbsp;€</td></tr>
+          <tr><th scope="row">3D-Drucker · 18 Std. × 3&nbsp;€</th><td>54,00&nbsp;€</td><td>54,00&nbsp;€</td></tr>
+          <tr><th scope="row">Entwicklung, Einrichtung und Verwaltung</th><td>600,00&nbsp;€</td><td>60,00&nbsp;€</td></tr>
+          <tr><th scope="row">Verpackung und Versand an die Schule</th><td>15,00&nbsp;€</td><td>15,00&nbsp;€</td></tr>
+          <tr class="subtotal"><th scope="row">Selbstkosten</th><td>1.753,00&nbsp;€</td><td>1.107,72&nbsp;€</td></tr>
+          <tr><th scope="row">Geplanter Gewinn vor Ertragsteuern</th><td>438,25&nbsp;€</td><td>276,93&nbsp;€</td></tr>
+          <tr><th scope="row">Verkaufspreis netto</th><td>2.191,25&nbsp;€</td><td>1.384,65&nbsp;€</td></tr>
+          <tr><th scope="row">Umsatzsteuer · 19&nbsp;%</th><td>416,34&nbsp;€</td><td>263,08&nbsp;€</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Endpreis je Koffer</th><td>2.607,59&nbsp;€</td><td>1.647,73&nbsp;€</td></tr></tfoot>
+      </table>
+      <p>Die Zielmarge beträgt <strong>20&nbsp;% vom Nettoverkaufspreis</strong>. Für zehn verkaufte Koffer ergibt das einen geplanten Gewinn von <strong>2.769,30&nbsp;€</strong> vor Ertragsteuern. Höhere Kosten oder weniger verkaufte Koffer verringern den Gewinn der Serie.</p>
+      <details>
+        <summary>Wie wurden die Beträge berechnet?</summary>
+        <ul>
+          <li><strong>Einkauf.</strong> Das Einzelstück trägt den ganzen Ersteinkauf. In der Serie werden Packungsreste weiterverwendet. Angesetzt sind dann brutto 868,96&nbsp;€ Teileverbrauch, 45,00&nbsp;€ Anlieferung und 0,82&nbsp;€ Druckstrom je Koffer. Das Modell unterstellt für diese Ausgaben einheitlich 19&nbsp;% Umsatzsteuer und vollen Vorsteuerabzug.</li>
+          <li><strong>Personal.</strong> Für Fertigung, Montage, Bestückung und Prüfung sind sechs Arbeitsstunden eingeplant. Die angenommenen 35&nbsp;€ je Stunde enthalten Lohn und Arbeitgeberkosten.</li>
+          <li><strong>Maschine.</strong> 18 Stunden Druckzeit können teilweise unbeaufsichtigt laufen. Der angenommene Satz von 3&nbsp;€ je Maschinenstunde deckt Wertverlust, Wartung und Verschleiß. Material und Strom stecken bereits im ersten Posten.</li>
+          <li><strong>Gemeinsame Kosten.</strong> Für die erste Ausführung sind einmalig 600&nbsp;€ für Entwicklung, Einrichtung und Verwaltung eingeplant. Beim Einzelstück trägt ein Käufer den gesamten Betrag. Bei zehn verkauften Koffern entfallen 60&nbsp;€ auf jedes Stück.</li>
+          <li><strong>Preisformel.</strong> Selbstkosten ÷ 0,80 ergeben den Nettoverkaufspreis. Darauf kommen im Modell 19&nbsp;% Umsatzsteuer. Für die anderen Lernkoffer gilt dieselbe Rechnung mit ihrer jeweiligen Stückliste, Arbeitszeit und Maschinenlaufzeit. <a href="https://www.gesetze-im-internet.de/ustg_1980/__12.html">Umsatzsteuersatz nach § 12 UStG</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="./#projekte">Zur Projektübersicht im LED Universum</a></div></footer>
+</body>
+</html>
