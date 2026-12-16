@@ -5,10 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090c16">
   <meta name="description" content="LED Universum Flieden-Struth: ein Konzept für leuchtende Räume, Lichtkunst und ein besonderes Erlebnis zu Hause.">
+  <link rel="canonical" href="https://rfsx-dev.github.io/LED_Universum_Flieden_Struth_fertig/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="LED Universum">
   <meta property="og:title" content="LED Universum · Flieden-Struth">
   <meta property="og:description" content="Ein Raum- und Lichtkunstkonzept in Planung – mit Bildideen, Videomontage und transparentem Projektstand.">
-  <meta property="og:image" content="assets/images/living-room.webp">
-  <link rel="canonical" href="https://led-universum-flieden.bouncyvole131.chatgpt.site/">
+  <meta property="og:url" content="https://rfsx-dev.github.io/LED_Universum_Flieden_Struth_fertig/">
+  <meta property="og:image" content="https://rfsx-dev.github.io/LED_Universum_Flieden_Struth_fertig/assets/images/living-room.jpg">
+  <meta property="og:image:secure_url" content="https://rfsx-dev.github.io/LED_Universum_Flieden_Struth_fertig/assets/images/living-room.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1254">
+  <meta property="og:image:height" content="1254">
+  <meta property="og:image:alt" content="Konzeptvisualisierung eines Wohnzimmers mit farbigem LED-Licht, großem Bildschirm und geschwungenem Sofa.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LED Universum · Flieden-Struth">
+  <meta name="twitter:description" content="Ein Raum- und Lichtkunstkonzept in Planung – mit Bildideen, Videomontage und transparentem Projektstand.">
+  <meta name="twitter:image" content="https://rfsx-dev.github.io/LED_Universum_Flieden_Struth_fertig/assets/images/living-room.jpg">
+  <meta name="twitter:image:alt" content="Konzeptvisualisierung eines Wohnzimmers mit farbigem LED-Licht, großem Bildschirm und geschwungenem Sofa.">
   <title>LED Universum · Flieden-Struth</title>
   <style>
     :root{color-scheme:dark;--bg:#080b14;--panel:#101522;--line:rgba(255,255,255,.12);--ink:#f5f4f1;--muted:#bbb9c4;--cyan:#9fe8ec;--violet:#bca4ff;--amber:#ffc777;--max:1180px}
@@ -127,9 +141,24 @@
     @media(prefers-reduced-motion:reduce){.idea-image img{transition:none}}
   </style>
 
+  <style>
+    .popup-links{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 24px}
+    .popup-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid rgba(188,164,255,.4);border-radius:999px;background:rgba(188,164,255,.08);color:var(--ink);font-weight:750;font-size:.88rem;text-decoration:none}
+    .popup-links a:hover{border-color:var(--cyan);color:var(--cyan)}
+    .popup-links a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+    html.popup-open{overflow:hidden}
+    html.popup-open body > :not(dialog){pointer-events:none}
+    html.led-dialogs-ready dialog:not([open]){display:none}
+    html.led-dialogs-ready dialog.popup-fallback[open]{display:block;position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);margin:0;z-index:10001;box-shadow:0 0 0 100vmax rgba(3,5,11,.88),0 28px 100px #000b}
+    html:not(.led-dialogs-ready) .welcome-dialog,html:not(.led-dialogs-ready) .newideas-dialog{display:block;position:relative;inset:auto;width:min(calc(100% - 32px),1040px);max-width:1040px;max-height:none;height:auto;aspect-ratio:auto;margin:24px auto;overflow:visible}
+    html:not(.led-dialogs-ready) .cover{height:auto;overflow:visible}
+    html:not(.led-dialogs-ready) .cover-top{min-height:260px}
+    html:not(.led-dialogs-ready) dialog .welcome-close,html:not(.led-dialogs-ready) [data-close-cover],html:not(.led-dialogs-ready) [data-close-new-ideas]{display:none}
+    @media(max-width:560px){.popup-links{gap:9px}.popup-links a{width:100%;font-size:.88rem}}
+  </style>
 </head>
 <body>
-  <dialog class="welcome-dialog" id="welcome-cover" aria-labelledby="cover-title" aria-describedby="cover-description">
+  <dialog open class="welcome-dialog" id="welcome-cover" aria-labelledby="cover-title" aria-describedby="cover-description">
     <button class="welcome-close" type="button" aria-label="Titelblatt schließen">×</button>
     <article class="cover" aria-label="DIN-A4-Titelblatt: LED Universum Flieden-Struth">
       <div class="cover-top">
@@ -144,12 +173,12 @@
           <section class="cover-card"><img decoding="async" src="assets/images/projects/project-inka-lab.webp" alt="Konzeptbild zum mobilen Lernlabor und INKA"><div><small>03 · Projekte</small><h3>Ideen zum Mitmachen</h3><p>Lernlabor × INKA, LABBREW und ELEFANTENFUSS.</p><p><a class="project-visit" href="normteilekoffer.html">Zum Normteilekoffer MT-01</a></p></div></section>
           <section class="cover-card"><img decoding="async" src="assets/images/new-ideas/peace-switch-robots.webp" alt="Symbolische Friedensvision mit Robotern"><div><small>04 · Zukunftsbilder</small><h3>Forschung und Raumfahrt</h3><p>Nanoroboter, Biocomputer, Quantenphysik, Mars, Skyhook und Robotik.</p></div></section>
         </div>
-        <div class="cover-ideas"><div><b>Neue Ideen: Leichtbauwagen, Felgen, Helikopterrotor und Lernkonzepte</b><p>Konzeptideen für Wohnen, Technik, Mobilität, Luftfahrt und Bildung.</p></div><button class="cover-action" type="button" data-open-new-ideas aria-haspopup="dialog" aria-controls="new-ideas-popup">Weitere Ideen ansehen</button></div>
+        <div class="cover-ideas"><div><b>Neue Ideen: Leichtbauwagen, Felgen, Helikopterrotor und Lernkonzepte</b><p>Konzeptideen für Wohnen, Technik, Mobilität, Luftfahrt und Bildung.</p></div><a class="cover-action" href="#new-ideas-popup" data-open-new-ideas aria-haspopup="dialog" aria-controls="new-ideas-popup">Weitere Ideen ansehen</a></div>
         <div class="cover-bottom"><p class="cover-note">Die Bilder zeigen Entwürfe. Für den Normteilekoffer sind Einzel- und Serienpreise kalkuliert.</p><div class="cover-actions"><a class="cover-action primary" href="#idee">Ideen entdecken</a><button class="cover-action" type="button" data-close-cover>Schließen</button></div></div>
       </div>
     </article>
   </dialog>
-  <dialog class="newideas-dialog" id="new-ideas-popup" aria-labelledby="newideas-title" aria-describedby="newideas-description">
+  <dialog open class="newideas-dialog" id="new-ideas-popup" aria-labelledby="newideas-title" aria-describedby="newideas-description">
     <button class="welcome-close" type="button" aria-label="Neue Ideen schließen" data-close-new-ideas>×</button>
     <div class="newideas-panel">
       <header class="newideas-heading"><div class="eyebrow">15 Konzeptideen</div><h2 id="newideas-title">Ideen für Alltag, Bildung und Technik.</h2><p id="newideas-description">Das Ideenuniversum verbindet Entwürfe zu Wohnen, Technik, Bildung und Mobilität. Neu hinzugekommen sind ein Leichtbauwagen mit freischwingenden Rädern, zwei Felgenstudien und ein Helikopterrotor nach dem Vorbild einer Spaltfrucht.</p></header>
@@ -176,7 +205,7 @@
   </dialog>
   <header class="topbar"><nav class="nav wrap" aria-label="Hauptnavigation"><a class="brand" href="#start">LED <span>Universum</span></a><div class="navlinks"><a href="#idee">Idee</a><a href="#raeume">Räume</a><a href="#aussenanlage">Außenanlage</a><a href="#planung">Planung</a><a href="#projekte">Projekte</a><a href="#labbrew">LABBREW</a><a href="#neue-ideen">Neue Ideen</a><a class="nav-cta" href="#unterstuetzen">Unterstützen</a></div></nav></header>
   <main id="start">
-    <section class="hero wrap" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow">Flieden-Struth · Raum- und Lichtkunst</div><h1 id="hero-title">Ein Zuhause.<br><em>Ein Universum.</em></h1><p>Das LED Universum ist ein Konzept für Räume, die sich mit Licht, Farbe und Atmosphäre verwandeln. Hier werden die Entwurfsideen und der aktuelle Planungsstand vorgestellt.</p><div class="hero-actions"><a class="button" href="#raeume">Räume entdecken</a><a class="button secondary" href="#film">Videomontage ansehen</a></div><div class="status"><i class="dot" aria-hidden="true"></i> Konzept- und Planungsphase</div></div><div class="hero-art"><div class="hero-photo"><img decoding="async" fetchpriority="high" src="assets/images/living-room.webp" alt="Konzeptvisualisierung eines Wohnraums mit farbigem LED-Licht"></div><div class="hero-label"><b>Licht, das Räume neu erzählt</b><span>Bildidee für die Living Lounge</span></div></div></section>
+    <section class="hero wrap" aria-labelledby="hero-title"><div class="hero-copy"><div class="eyebrow">Flieden-Struth · Raum- und Lichtkunst</div><h1 id="hero-title">Ein Zuhause.<br><em>Ein Universum.</em></h1><p>Das LED Universum ist ein Konzept für Räume, die sich mit Licht, Farbe und Atmosphäre verwandeln. Hier werden die Entwurfsideen und der aktuelle Planungsstand vorgestellt.</p><div class="hero-actions"><a class="button" href="#raeume">Räume entdecken</a><a class="button secondary" href="#film">Videomontage ansehen</a></div><div class="popup-links" aria-label="Pop-ups öffnen"><a href="#welcome-cover" data-open-cover aria-haspopup="dialog" aria-controls="welcome-cover">Titelblatt öffnen</a><a href="#new-ideas-popup" data-open-new-ideas aria-haspopup="dialog" aria-controls="new-ideas-popup">15 Ideen mit Teekoffer</a></div><div class="status"><i class="dot" aria-hidden="true"></i> Konzept- und Planungsphase</div></div><div class="hero-art"><div class="hero-photo"><img decoding="async" fetchpriority="high" src="assets/images/living-room.webp" alt="Konzeptvisualisierung eines Wohnraums mit farbigem LED-Licht"></div><div class="hero-label"><b>Licht, das Räume neu erzählt</b><span>Bildidee für die Living Lounge</span></div></div></section>
     <section class="section" id="idee"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Die Idee</div><h2>Mehr als Beleuchtung.</h2></div><p>Ein Zusammenspiel aus Lichtinszenierung, ausgewählten Materialien und individuellen Raumkonzepten.</p></div><div class="intro-grid"><p class="lead">Das Projekt denkt Licht als Teil der Architektur: indirekt, stimmungsvoll und auf die Nutzung des jeweiligen Raums abgestimmt.</p><div class="principles"><div class="principle"><div class="num">01</div><div><b>Atmosphäre gestalten</b><span>Farbige Lichtakzente und indirekte Beleuchtung sollen unterschiedliche Stimmungen ermöglichen.</span></div></div><div class="principle"><div class="num">02</div><div><b>Räume verbinden</b><span>Wiederkehrende Formen und Lichtlinien geben den einzelnen Bereichen einen gemeinsamen Charakter.</span></div></div><div class="principle"><div class="num">03</div><div><b>Schrittweise planen</b><span>Materialien, technische Umsetzung, Kosten und Zeitplan müssen noch konkretisiert werden.</span></div></div></div></div></div></section>
     <section class="section" id="raeume"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Entwurfsideen</div><h2>Drei Räume. Ein Lichtkonzept.</h2></div><p>Die Bilder zeigen konzeptionelle Visualisierungen. Sie stellen keine fertig gebauten Räume dar. Bild anklicken zum Vergrößern.</p></div><div class="gallery">
 <a class="room-card" href="assets/images/living-room.jpg" target="_blank" rel="noopener"><img decoding="async" src="assets/images/living-room.webp" alt="Visualisierung des LED-Wohnzimmers" loading="lazy"><div class="room-info"><small>01 · Wohnen</small><h3>LED-Wohnzimmer</h3><p>Warme Holztöne, indirekte Beleuchtung und eine farbige Lichtwand.</p><span class="image-hint">Bild in voller Größe öffnen ↗</span></div></a>
@@ -204,7 +233,7 @@
       <a class="project-card" href="assets/images/projects/project-can-cooler.webp" target="_blank" rel="noopener"><img decoding="async" src="assets/images/projects/project-can-cooler.webp" alt="Konzeptvisualisierung eines kompakten Dosenkühlers mit vertikalen Gegenlaufrollen und dünnem Kühlfilm" loading="lazy"><div class="project-copy"><small>Produktidee · Kühlung</small><h3>Pocket-Dosenkühler</h3><p>Ein kompakter Zylinder mit vertikalen Gegenlaufrollen, leichter Hülle und dünnem Kühlfilm – als Konzeptvisualisierung.</p><span class="project-visit">Konzeptbild vergrößern</span></div></a>
     </div><p class="project-access">Einige verlinkte Vorhaben sind private Prototypen. Der Zugriff richtet sich nach der Freigabe der jeweiligen Projektseite.</p></div></section>
     <section class="section" id="labbrew" aria-labelledby="labbrew-title"><div class="wrap"><div class="section-head"><div><div class="eyebrow">LABBREW · Küche und Technik</div><h2 id="labbrew-title">Kaffee als sichtbarer Prozess.</h2></div><p>Die Glaskaffeemaschine verbindet eine Laborästhetik mit einem nachvollziehbaren Brühablauf. Messskalen und Glasgefäße machen die einzelnen Schritte sichtbar.</p></div><div class="labbrew-layout"><div class="labbrew-copy"><p>Der Entwurf führt vom präzisen Mahlen über das Vorbrühen bis zur Extraktion und Filtration in eine Glaskaraffe. Die Parameter sollen an Bohne und gewünschtes Ergebnis angepasst werden können.</p><ol class="labbrew-steps"><li><div><b>Mahlen und dosieren</b><span>Bohnenmenge und Mahlgrad als einstellbare Ausgangswerte.</span></div></li><li><div><b>Wasser temperieren</b><span>Die Wassertemperatur wird kontrolliert und angezeigt.</span></div></li><li><div><b>Vorbrühen</b><span>Eine kurze, dosierte Vorbenetzung bereitet das Kaffeemehl vor.</span></div></li><li><div><b>Extrahieren</b><span>Brühzeit und Wasserführung bestimmen gemeinsam den Ablauf.</span></div></li><li><div><b>Filtern und servieren</b><span>Der fertige Kaffee läuft sichtbar in eine Glaskaraffe.</span></div></li></ol><div class="labbrew-note"><b>Konzeptstatus:</b> Gestaltungsidee, kein geprüfter Prototyp. Druckführende und elektrische Komponenten sowie Werkstoffe, Temperaturführung und Schutzmaßnahmen benötigen eine eigenständige technische Auslegung und Prüfung.</div></div><figure class="labbrew-visual"><img decoding="async" src="assets/images/projects/project-labbrew.webp" alt="Konzeptvisualisierung der gläsernen LABBREW-Kaffeemaschine" loading="lazy"><figcaption>Konzeptvisualisierung · kein gebauter Prototyp.</figcaption></figure></div></div></section>
-    <section class="section" id="neue-ideen" aria-labelledby="ideas-title"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Neue Konzeptideen</div><h2 id="ideas-title">Forschung, Raumfahrt und Zukunftsbilder.</h2></div><p>Die neuen Ideen erweitern die Projektübersicht um Wissenschaft, Raumfahrt, Werkstofffragen und eine symbolische Friedensvision.</p></div><div class="newideas-popup-link"><button class="button secondary" type="button" data-open-new-ideas aria-haspopup="dialog" aria-controls="new-ideas-popup">Alle 15 Konzeptideen ansehen</button></div><div class="ideas-grid">
+    <section class="section" id="neue-ideen" aria-labelledby="ideas-title"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Neue Konzeptideen</div><h2 id="ideas-title">Forschung, Raumfahrt und Zukunftsbilder.</h2></div><p>Die neuen Ideen erweitern die Projektübersicht um Wissenschaft, Raumfahrt, Werkstofffragen und eine symbolische Friedensvision.</p></div><div class="newideas-popup-link"><a class="button secondary" href="#new-ideas-popup" data-open-new-ideas aria-haspopup="dialog" aria-controls="new-ideas-popup">Alle 15 Konzeptideen ansehen</a></div><div class="ideas-grid">
       <article class="idea-card"><a class="idea-image" href="assets/images/new-ideas/nanorobots.webp" target="_blank" rel="noopener" aria-label="Konzeptbild der Nanoroboter in voller Größe öffnen"><img decoding="async" src="assets/images/new-ideas/nanorobots.webp" alt="Konzeptvisualisierung winziger Nanoroboter in einem Blutstrom" loading="lazy"></a><div class="idea-copy"><small>Medizin · Forschungsidee</small><h3>Nanoroboter im Blutstrom</h3><p>Visualidee zur Erforschung sehr kleiner Systeme im Blutstrom. Diagnostische oder therapeutische Anwendungen, Sicherheit und technische Umsetzbarkeit sind offen.</p><a class="idea-image-link" href="assets/images/new-ideas/nanorobots.webp" target="_blank" rel="noopener">Konzeptbild groß ansehen</a></div></article>
       <article class="idea-card"><a class="idea-image" href="assets/images/new-ideas/neuron-chip.webp" target="_blank" rel="noopener" aria-label="Konzeptbild des Neuronen-Chips in voller Größe öffnen"><img decoding="async" src="assets/images/new-ideas/neuron-chip.webp" alt="Kultivierte Neuronen auf einem Mikroelektroden-Chip als Forschungskonzept" loading="lazy"></a><div class="idea-copy"><small>Biotechnologie · Forschungsidee</small><h3>Biocomputer aus kultivierten Neuronen</h3><p>Konzeptbild für die Untersuchung neuronaler Signale auf einem Mikroelektroden-Chip. Aufbau, biologische Sicherheit, Ethik und mögliche Anwendungen sind nicht geprüft.</p><a class="idea-image-link" href="assets/images/new-ideas/neuron-chip.webp" target="_blank" rel="noopener">Konzeptbild groß ansehen</a></div></article>
       <article class="idea-card"><a class="idea-image" href="assets/images/new-ideas/quantum-computer.webp" target="_blank" rel="noopener" aria-label="Konzeptbild des Quantencomputers in voller Größe öffnen"><img decoding="async" src="assets/images/new-ideas/quantum-computer.webp" alt="Supraleitender Quantencomputer in einem Verdünnungskryostaten" loading="lazy"></a><div class="idea-copy"><small>Grundlagenforschung · Physik</small><h3>Quantencomputer und Teilchenphysik</h3><p>Die Bildideen verbinden Quantencomputer, Higgs-Boson, Quarks und Leptonen. Sie illustrieren Forschungsfelder und belegen keine neue Entdeckung oder geprüfte technische Leistung.</p><a class="idea-image-link" href="assets/images/new-ideas/quantum-computer.webp" target="_blank" rel="noopener">Konzeptbild groß ansehen</a></div></article>
@@ -217,7 +246,138 @@
   </main>
   <footer class="footer"><div class="wrap footer-inner"><span>LED Universum · Flieden-Struth</span><span>Konzept- und Planungsstand · Bildmaterial illustrativ</span><a href="https://werkstatt-schnarr.bouncyvole131.chatgpt.site/" rel="noreferrer nofollow">Werkstatt Schnarr · Privat</a><a href="#start">Nach oben</a></div></footer>
   <script>
-    (()=>{const cover=document.getElementById('welcome-cover'),ideas=document.getElementById('new-ideas-popup');if(!cover||!ideas)return;const closeCover=()=>cover.close();const closeIdeas=()=>ideas.close();const openIdeas=()=>{if(cover.open)cover.close();if(!ideas.open)ideas.showModal()};cover.querySelector('.welcome-close').addEventListener('click',closeCover);cover.querySelector('[data-close-cover]').addEventListener('click',closeCover);cover.addEventListener('click',event=>{if(event.target===cover)closeCover()});cover.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',closeCover));document.querySelectorAll('[data-open-new-ideas]').forEach(button=>button.addEventListener('click',openIdeas));ideas.querySelectorAll('[data-close-new-ideas]').forEach(button=>button.addEventListener('click',closeIdeas));ideas.addEventListener('click',event=>{if(event.target===ideas)closeIdeas()});try{if(!localStorage.getItem('led-cover-seen')){cover.showModal();localStorage.setItem('led-cover-seen','1')}}catch{if(!cover.open)cover.showModal()}})();
+    (() => {
+      const cover = document.getElementById('welcome-cover');
+      const ideas = document.getElementById('new-ideas-popup');
+      if (!cover || !ideas) return;
+      const root = document.documentElement;
+      const dialogs = [cover, ideas];
+      const background = [...document.body.children].filter(element =>
+        !dialogs.includes(element) && !['SCRIPT', 'STYLE'].includes(element.tagName));
+      const ideasTrigger = document.querySelector('.popup-links [data-open-new-ideas]');
+      let active = null;
+      let returnFocus = null;
+      let backgroundState = [];
+
+      function requestedDialog() {
+        if (['#welcome-cover', '#titelblatt'].includes(location.hash)) return cover;
+        if (['#new-ideas-popup', '#ideen', '#teekoffer'].includes(location.hash)) return ideas;
+        return null;
+      }
+
+      function closeDialog(restoreFocus = true, clearFragment = true) {
+        if (!active) return;
+        const dialog = active;
+        active = null;
+        if (!dialog.classList.contains('popup-fallback') && typeof dialog.close === 'function') {
+          try { dialog.close(); } catch (_) { dialog.removeAttribute('open'); }
+        } else {
+          dialog.removeAttribute('open');
+        }
+        dialog.classList.remove('popup-fallback');
+        dialog.removeAttribute('aria-modal');
+        backgroundState.forEach(([element, wasInert]) => {
+          if (!wasInert) element.removeAttribute('inert');
+        });
+        backgroundState = [];
+        root.classList.remove('popup-open');
+        if (clearFragment && requestedDialog()) {
+          try {
+            const address = new URL(location.href);
+            address.hash = '';
+            history.replaceState(history.state, '', address.href);
+          } catch (_) {
+            try { location.hash = ''; } catch (_) {}
+          }
+        }
+        if (restoreFocus && returnFocus && returnFocus.isConnected) {
+          returnFocus.focus({preventScroll: true});
+          returnFocus = null;
+        }
+      }
+
+      function openDialog(dialog, trigger) {
+        if (active === dialog && dialog.hasAttribute('open')) return;
+        if (trigger && (!active || !active.contains(trigger))) returnFocus = trigger;
+        if (!returnFocus) {
+          returnFocus = document.querySelector(dialog === cover ? '.popup-links [data-open-cover]' : '.popup-links [data-open-new-ideas]');
+        }
+        closeDialog(false, false);
+        active = dialog;
+        root.classList.add('popup-open');
+        dialog.setAttribute('aria-modal', 'true');
+        try {
+          if (typeof dialog.showModal !== 'function') throw new Error('dialog-unavailable');
+          dialog.showModal();
+        } catch (_) {
+          dialog.classList.add('popup-fallback');
+          dialog.setAttribute('open', '');
+          backgroundState = background.map(element => [element, element.hasAttribute('inert')]);
+          background.forEach(element => element.setAttribute('inert', ''));
+        }
+        dialog.scrollTop = 0;
+        const scroller = dialog.querySelector('.cover');
+        if (scroller) scroller.scrollTop = 0;
+        const closeButton = dialog.querySelector('.welcome-close');
+        if (closeButton) closeButton.focus({preventScroll: true});
+      }
+
+      document.querySelectorAll('[data-open-cover], [data-open-new-ideas]').forEach(trigger => {
+        trigger.addEventListener('click', event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          openDialog(trigger.hasAttribute('data-open-cover') ? cover : ideas, trigger);
+        });
+      });
+      dialogs.forEach(dialog => {
+        dialog.querySelectorAll('.welcome-close, [data-close-cover], [data-close-new-ideas]').forEach(button => {
+          button.addEventListener('click', () => closeDialog());
+        });
+        dialog.addEventListener('cancel', event => {
+          event.preventDefault();
+          closeDialog();
+        });
+        dialog.addEventListener('click', event => {
+          if (event.target !== dialog) return;
+          const rect = dialog.getBoundingClientRect();
+          if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeDialog();
+        });
+        dialog.addEventListener('close', () => {
+          if (active === dialog && !dialog.hasAttribute('open')) closeDialog();
+        });
+        dialog.querySelectorAll('a[href^="#"]:not([data-open-cover]):not([data-open-new-ideas])').forEach(link => {
+          link.addEventListener('click', () => closeDialog(false));
+        });
+      });
+      document.addEventListener('keydown', event => {
+        if (!active || !active.classList.contains('popup-fallback')) return;
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          closeDialog();
+        }
+        if (event.key === 'Tab') {
+          const controls = [...active.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter(element => element.getClientRects().length);
+          const first = controls[0], last = controls[controls.length - 1];
+          if (event.shiftKey && (document.activeElement === first || !active.contains(document.activeElement))) {
+            event.preventDefault();
+            if (last) last.focus();
+          } else if (!event.shiftKey && (document.activeElement === last || !active.contains(document.activeElement))) {
+            event.preventDefault();
+            if (first) first.focus();
+          }
+        }
+      });
+      window.addEventListener('hashchange', () => {
+        const requested = requestedDialog();
+        if (requested) openDialog(requested);
+        else closeDialog(false, false);
+      });
+      dialogs.forEach(dialog => dialog.removeAttribute('open'));
+      root.classList.add('led-dialogs-ready');
+      const requested = requestedDialog();
+      if (requested) openDialog(requested, requested === ideas ? ideasTrigger : null);
+      else if (!location.hash) openDialog(cover);
+    })();
   </script>
   <script>
     (()=>{const zones={kueche:{title:'Terrasse und Outdoor-Küche',description:'Eine offene Aufenthaltsfläche verbindet Essen, Kochen und den Garten. Als Ausstattungsideen sind Grill und Pizzaofen vorgesehen.',question:'Position und Größe der Terrasse, Wetterschutz, sichere Grill- und Ofenplätze sowie Strom- und Wasseranschlüsse sind noch festzulegen.'},beete:{title:'Hydroponikbeete am Küchenzugang',description:'Hochbeete nahe der Küche bilden eine kurze Verbindung zwischen Anbau und Zubereitung. Hydroponik ist hier eine Konzeptidee; eine konkrete Anlage ist nicht festgelegt.',question:'Wasserführung, Nährstoffkreislauf, Strombedarf, Entwässerung und ein wartungsfreundlicher Aufbau müssen fachlich geplant werden.'},obst:{title:'Obst- und Beerengarten',description:'Pflaume, Mirabelle, Himbeere, Brombeere, Heidelbeere, Erdbeere und Holunder sind als Bepflanzungsideen vorgemerkt.',question:'Standorte, Pflanzabstände, Boden- und Lichtverhältnisse sowie Pflegewege sind vor der Pflanzenauswahl zu prüfen.'},wellness:{title:'Wellnesszone im Garten',description:'Sauna, Jacuzzi und eine Regen- oder Eisdusche mit Nebeleffekt bilden die bisherige Gestaltungsidee. Eine unterirdische Kältekammer ist zusätzlich als offene Konzeptidee vorgemerkt.',question:'Tragfähigkeit, Feuchte- und Wärmeschutz, Lüftung, Entwässerung, Elektroanschlüsse und Privatsphäre sind technische Prüfpunkte.'},lichtweg:{title:'Lichtweg zwischen den Bereichen',description:'Ein geschwungener Weg kann Terrasse, Beete, Obstgarten und Wellnesszone zu einem abendlichen Rundgang verbinden. Die Lichtführung bleibt zunächst eine gestalterische Idee.',question:'Wegverlauf, Beleuchtungsstärke, Blendung, Außenstrom, Steuerung und Schutz gegen Witterung sind noch nicht untersucht.'}};const buttons=[...document.querySelectorAll('[data-zone]')],title=document.getElementById('zone-title'),description=document.getElementById('zone-description'),question=document.getElementById('zone-question');function selectZone(key){const z=zones[key];if(!z)return;title.textContent=z.title;description.textContent=z.description;question.textContent=z.question;buttons.forEach(b=>{const selected=b.dataset.zone===key;if(b.classList.contains('zone-tab'))b.setAttribute('aria-selected',String(selected));else b.setAttribute('aria-pressed',String(selected));});}buttons.forEach(button=>button.addEventListener('click',()=>selectZone(button.dataset.zone)));})();
